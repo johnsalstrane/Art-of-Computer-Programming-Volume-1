@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Art of Computer Programming Volume 1/Art of Computer Programming Volume 1.vcxproj" />
+</Solution>
